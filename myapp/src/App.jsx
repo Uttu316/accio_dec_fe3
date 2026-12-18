@@ -1,25 +1,36 @@
-import { useState } from "react";
-import heroImg from "./assets/hero.png";
-import reactLogo from "./assets/react.svg";
-import viteLogo from "./assets/vite.svg";
 import "./App.css";
+import Footer from "./components/footer";
+import Header from "./components/header";
 
 function App() {
-  const [count, setCount] = useState(0);
+  let fname = "Utkarsh";
+  let lname = "Gupta";
+  const getCompanyName = () => {
+    return "Accio Job";
+  };
+  const user = {
+    name: "Ansh",
+    city: "Pune",
+    country: "India",
+  };
 
+  const isEligible = false;
+  const userAge = 17;
   return (
-    <>
-      <div>
-        <h3>Welcome to React</h3>
-        <ul>
-          <ol>
-            <li>Javascript</li>
-            <li>HTML</li>
-            <li>CSS</li>
-          </ol>
-        </ul>
-      </div>
-    </>
+    <div>
+      <Header />
+      <h1>Welcome to React</h1>
+      <h2>By - {fname + " " + lname}</h2>
+      {2 + 2}
+      {getCompanyName()}
+      {isEligible && <h3>You can Party</h3>}
+      {userAge > 18 ? <h3>You can Vote</h3> : <h3>You should Study</h3>}
+      <ul>{[<li>A</li>, <li>B</li>, <li>C</li>]}</ul>
+      {user.name}
+      {user.city}
+      {user.country}
+      <Footer />
+    </div>
   );
 }
 
