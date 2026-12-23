@@ -1,0 +1,118 @@
+.wrapper {
+  max-width: 520px;
+  margin: 32px auto;
+  padding: 0 16px;
+  color: #3e2c1c;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px 22px;
+  background: #fbf3e0;
+  border: 2px solid #5a3e24;
+  outline: 1px solid #5a3e24;
+  outline-offset: -8px;
+  border-radius: 4px;
+  box-shadow: 6px 6px 0 rgba(90, 62, 36, 0.45);
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.label {
+  font-family: "Playfair Display", Georgia, serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #7a2e1d;
+  letter-spacing: 0.5px;
+}
+
+.input,
+.textarea {
+  padding: 8px 10px;
+  font-family: "Special Elite", "Courier New", monospace;
+  font-size: 0.95rem;
+  color: #3e2c1c;
+  background: #fff8e7;
+  border: 2px solid #8b5e34;
+  border-radius: 3px;
+  box-shadow: inset 2px 2px 0 rgba(139, 94, 52, 0.15);
+}
+
+.textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.input:focus,
+.textarea:focus {
+  outline: none;
+  border-color: #7a2e1d;
+  background: #fffdf2;
+}
+
+.button {
+  align-self: flex-end;
+  padding: 8px 22px;
+  font-family: "Special Elite", "Courier New", monospace;
+  font-size: 0.95rem;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fbf3e0;
+  background: #7a2e1d;
+  border: 2px solid #5a3e24;
+  border-radius: 3px;
+  box-shadow: 3px 3px 0 rgba(90, 62, 36, 0.5);
+  cursor: pointer;
+  transition: transform 0.1s ease, box-shadow 0.1s ease;
+}
+
+.button:hover {
+  background: #8f3a26;
+}
+
+.button:active {
+  transform: translate(3px, 3px);
+  box-shadow: none;
+}
+
+/* Tasks */
+.tasks {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 28px;
+}
+
+.task {
+  padding: 14px 18px;
+  background: #fff8e7;
+  border: 1px solid #8b5e34;
+  border-left: 6px solid #7a2e1d;
+  border-radius: 3px;
+  box-shadow: 4px 4px 0 rgba(90, 62, 36, 0.35);
+}
+
+.taskName {
+  margin-bottom: 6px;
+  padding-bottom: 4px;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #7a2e1d;
+  border-bottom: 1px dashed #8b5e34;
+}
+
+.taskMessage {
+  font-family: "Special Elite", "Courier New", monospace;
+  font-size: 0.9rem;
+  color: #5b4630;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
